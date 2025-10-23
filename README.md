@@ -2,6 +2,12 @@
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.8.
 
+## Documentation
+
+- [API Reference](docs/API_REFERENCE.md)
+- [Components and Services](docs/COMPONENTS.md)
+- [Usage Guide](docs/USAGE_GUIDE.md)
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
